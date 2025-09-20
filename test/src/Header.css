@@ -1,0 +1,82 @@
+.section_1 {
+  position: relative;
+  background-image: url("./public/background.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height:100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 20px;
+  padding: 20px;
+}
+
+
+.nav-links {
+  gap: 10px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+.nav-links ul{
+  display:flex;
+  flex-wrap: wrap;
+  gap:15px;
+  font-size:10px;
+  
+}
+.nav-links a {
+  
+  color: dimgrey;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 10px;
+  margin-top:15px;
+  margin-right:10px;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.logo  {
+  width: 30px;
+  height:40px; 
+  margin-left: 50px;
+}
+
+.name-center h1{
+  color: white;
+  font-size: 35px;
+  font-family:"Montserrat", sans-serif;
+  padding-top: 100px;
+  text-align: center;
+  font-weight: 800;
+}
+.name-center h2{
+  text-align:center;
+  color:white;
+  font-size:25px;
+  font-weight: 800px;
+  
+}
+.wave {
+  position:absolute;
+  width: 100%;
+  height: 100px;
+  bottom: 0;
+  left: 0;
+  z-index:1;
+  overflow: hidden;
+}
+
+.wave svg {
+  position: relative;
+  display: block;
+  width: calc(100% + 1.3px);
+  height: 100%;
+}
+
+.wave path {
+  fill: white;
+}
